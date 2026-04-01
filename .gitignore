@@ -1,0 +1,43 @@
+# Environment
+.env
+venv/
+.venv/
+node_modules/
+
+# Build & Distribution
+dist/
+build/
+target/
+coverage/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs & Runtime
+logs/
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Project specific
+score.json
+output/
+data/*.json
+!data/sample_*.json
+
+# OS
+.DS_Store
+Thumbs.db

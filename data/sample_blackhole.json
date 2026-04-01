@@ -1,0 +1,38 @@
+[
+  {
+    "patient_id": "P002",
+    "record_type": "入院记录",
+    "content": "患者因「发现肺结节1月余」入院。入院后完善胸部CT检查。",
+    "timestamp": "2024-01-20 09:00:00"
+  },
+  {
+    "patient_id": "P002",
+    "record_type": "诊断",
+    "content": "胸部CT提示右肺上叶见一约8mm磨玻璃结节，考虑早期肺癌可能。",
+    "timestamp": "2024-01-20 15:00:00"
+  },
+  {
+    "patient_id": "P002",
+    "record_type": "医嘱",
+    "content": "今日开具肿瘤标志物检查：CEA、AFP、NSE、CYFRA21-1。",
+    "timestamp": "2024-01-21 08:30:00"
+  },
+  {
+    "patient_id": "P002",
+    "record_type": "医嘱",
+    "content": "今日开具PET-CT检查，评估全身转移情况。",
+    "timestamp": "2024-01-21 08:35:00"
+  },
+  {
+    "patient_id": "P002",
+    "record_type": "病程",
+    "content": "患者一般情况可，无发热，无咳嗽咳痰，无胸闷气促。等待检查结果。",
+    "timestamp": "2024-01-22 09:00:00"
+  },
+  {
+    "patient_id": "P002",
+    "record_type": "护理",
+    "content": "患者神志清楚，精神可，体温37.0℃，血压125/78mmHg。",
+    "timestamp": "2024-01-22 08:50:00"
+  }
+]
